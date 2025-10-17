@@ -83,20 +83,20 @@ const styles = StyleSheet.create({
   } as ViewStyle,
 
   header: {
-    backgroundColor: '#3b82f6',
+    backgroundColor: '#E6F6FF',
     padding: 16,
     paddingTop: 20,
     width: '100%',
   } as ViewStyle,
 
   headerTitle: {
-    color: 'white',
+    color: '#082F49',
     fontSize: 28,
-    fontWeight: 'bold',
+    fontWeight: '700',
   } as TextStyle,
 
   headerCount: {
-    color: 'rgba(255,255,255,0.8)',
+    color: '#145DA0',
     fontSize: 16,
   } as TextStyle,
 

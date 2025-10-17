@@ -1,18 +1,22 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, Image, ImageSourcePropType } from 'react-native';
 
 type DefaultCardProps = {
   title: string;
   description: string;
-  emoji: string;
+  image?: ImageSourcePropType;
   onPress: () => void;
 };
 
-export function DefaultCard({ title, description, emoji, onPress }: DefaultCardProps) {
+export function DefaultCard({ title, description, image, onPress }: DefaultCardProps) {
   return (
     <TouchableOpacity onPress={onPress}>
       <View style={styles.card}>
-        <Text style={styles.emoji}>{emoji}</Text>
+        {image ? (
+          <Image source={image} style={styles.media} resizeMode="cover" />
+        ) : (
+          <View style={styles.mediaPlaceholder} />
+        )}
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.description}>{description}</Text>
         <TouchableOpacity 
@@ -28,7 +32,7 @@ export function DefaultCard({ title, description, emoji, onPress }: DefaultCardP
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: 'white',
+    backgroundColor: '#F8FAFC',
     borderRadius: 16,
     padding: 24,
     width: '100%',
@@ -43,6 +47,19 @@ const styles = StyleSheet.create({
     fontSize: 40,
     marginBottom: 16,
     textAlign: 'center',
+  },
+  media: {
+    width: '100%',
+    height: 140,
+    borderRadius: 12,
+    marginBottom: 16,
+  },
+  mediaPlaceholder: {
+    width: '100%',
+    height: 140,
+    borderRadius: 12,
+    marginBottom: 16,
+    backgroundColor: '#EEF2FF',
   },
   title: {
     fontSize: 20,
@@ -59,13 +76,13 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   button: {
-    backgroundColor: '#93C5FD', // Azul pastel
+    backgroundColor: '#7DD3FC', // Azul claro cómodo
     padding: 14,
     borderRadius: 10,
     alignItems: 'center',
   },
   buttonText: {
-    color: '#1E40AF', // Azul oscuro para contraste
+    color: '#0369A1', // Azul profundo para contraste
     fontWeight: 'bold',
     fontSize: 16,
   },

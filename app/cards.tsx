@@ -13,11 +13,11 @@ export default function CardsScreen() {
     <ScrollView style={{ flex: 1, backgroundColor: '#f3f4f6' }}>
       {/* Header */}
       <View style={{ padding: 16, marginBottom: 8, alignItems: 'center' }}>
-        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#111827', marginBottom: 4 }}>
-          Componentes Card
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#0F172A', marginBottom: 4 }}>
+          Muestra de Tarjetas
         </Text>
-        <Text style={{ fontSize: 16, color: '#6b7280' }}>
-          Ejemplos de variantes
+        <Text style={{ fontSize: 16, color: '#475569' }}>
+          Variantes y estilos de tarjeta
         </Text>
       </View>
 
@@ -29,19 +29,19 @@ export default function CardsScreen() {
         width: '100%',
         alignSelf: 'center'
       }}>
-        <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Default Cards</Text>
-        <DefaultCard
-          title="React Native"
-          description="Framework para crear aplicaciones móviles multiplataforma"
-          emoji="📱"
-          onPress={() => handlePress('React Native')}
-        />
-        <DefaultCard
-          title="Desarrollo Web"
-          description="Aprende las tecnologías más demandadas en desarrollo web"
-          emoji="💻"
-          onPress={() => handlePress('Desarrollo Web')}
-        />
+  <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Tarjetas Estándar</Text>
+          <DefaultCard
+            title="React Native"
+            description="Framework para crear aplicaciones móviles multiplataforma"
+            image={{ uri: 'https://picsum.photos/seed/reactnative/800/400' }}
+            onPress={() => handlePress('React Native')}
+          />
+          <DefaultCard
+            title="Desarrollo Web"
+            description="Aprende las tecnologías más demandadas en desarrollo web"
+            image={{ uri: 'https://picsum.photos/seed/webdev/800/400' }}
+            onPress={() => handlePress('Desarrollo Web')}
+          />
       </View>
 
       {/* Featured Cards Section */}
@@ -52,14 +52,14 @@ export default function CardsScreen() {
         width: '100%',
         alignSelf: 'center'
       }}>
-        <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Featured Cards</Text>
-        <FeaturedCard
-          title="Curso Full Stack"
-          description="¡Conviértete en desarrollador full stack! Aprende frontend, backend y bases de datos"
-          emoji="🚀"
-          badge="DESTACADO"
-          onPress={() => handlePress('Curso Full Stack')}
-        />
+  <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Tarjetas Destacadas</Text>
+          <FeaturedCard
+            title="Curso Full Stack"
+            description="¡Conviértete en desarrollador full stack! Aprende frontend, backend y bases de datos"
+            image={{ uri: 'https://picsum.photos/seed/fullstack/800/400' }}
+            badge="DESTACADO"
+            onPress={() => handlePress('Curso Full Stack')}
+          />
       </View>
 
       {/* Compact Cards Section */}
@@ -70,25 +70,25 @@ export default function CardsScreen() {
         width: '100%',
         alignSelf: 'center'
       }}>
-        <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Compact Cards</Text>
-        <CompactCard
-          title="HTML & CSS"
-          description="Fundamentos del desarrollo web"
-          emoji="🎨"
-          onPress={() => handlePress('HTML & CSS')}
-        />
-        <CompactCard
-          title="JavaScript"
-          description="El lenguaje de la web"
-          emoji="⚡"
-          onPress={() => handlePress('JavaScript')}
-        />
-        <CompactCard
-          title="Base de Datos"
-          description="SQL y NoSQL"
-          emoji="💾"
-          onPress={() => handlePress('Base de Datos')}
-        />
+  <Text style={{ fontSize: 24, fontWeight: 'bold', marginBottom: 16, alignSelf: 'flex-start' }}>Tarjetas Compactas</Text>
+          <CompactCard
+            title="HTML & CSS"
+            description="Fundamentos del desarrollo web"
+            image={{ uri: 'https://picsum.photos/seed/htmlcss/200/200' }}
+            onPress={() => handlePress('HTML & CSS')}
+          />
+          <CompactCard
+            title="JavaScript"
+            description="El lenguaje de la web"
+            image={{ uri: 'https://picsum.photos/seed/javascript/200/200' }}
+            onPress={() => handlePress('JavaScript')}
+          />
+          <CompactCard
+            title="Base de Datos"
+            description="SQL y NoSQL"
+            image={{ uri: 'https://picsum.photos/seed/database/200/200' }}
+            onPress={() => handlePress('Base de Datos')}
+          />
       </View>
     </ScrollView>
   );

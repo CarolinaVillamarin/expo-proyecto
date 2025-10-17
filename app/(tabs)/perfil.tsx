@@ -8,12 +8,12 @@ export default function PerfilScreen() {
         <View style={styles.profileCard}>
           {/* Foto de perfil circular */}
           <Image
-            source={require('../../assets/images/profile/profile-photo.jpg.jpeg')}
+            source={require('../../assets/images/FOTO_JARITH.jpg')}
             style={styles.profilePhoto}
           />
           
           {/* Nombre y profesión */}
-          <Text style={styles.name}>Valentina Ruiz</Text>
+          <Text style={styles.name}>jarith Villamarin</Text>
           <Text style={styles.profession}>Desarrolladora de software</Text>
 
           {/* Divisor */}
@@ -22,10 +22,10 @@ export default function PerfilScreen() {
           {/* Información de contacto */}
           <View style={styles.contactInfo}>
             <Text style={styles.contactItem}>
-              📧 Email: 202215.clv@gmail.com
+              📧 Email: villacarito507@gmail.com
             </Text>
             <Text style={styles.contactItem}>
-              📱 Teléfono: 3204482812
+              📱 Teléfono: 3222545311
             </Text>
             <Text style={styles.contactItem}>
               📍 Ciudad: Bogotá
@@ -39,8 +39,8 @@ export default function PerfilScreen() {
             Sobre mí
           </Text>
           <Text style={styles.aboutText}>
-            Soy una mujer que estudia Análisis y Desarrollo de Software y me encanta aprender sobre tecnología y programación.
-            Me considero responsable y dedicada, y siempre trato de dar lo mejor de mí en cada proyecto y desafío que se me presenta.
+            Soy estudiante de Análisis y Desarrollo de Software, apasionada por la tecnología y la programación.
+            Me considero responsable y dedicada; siempre busco dar lo mejor de mí en cada proyecto y desafío.
           </Text>
         </View>
       </ScrollView>

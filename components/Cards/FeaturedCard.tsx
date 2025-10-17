@@ -1,23 +1,22 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, Image, ImageSourcePropType } from 'react-native';
 
 type FeaturedCardProps = {
   title: string;
   description: string;
-  emoji: string;
+  image?: ImageSourcePropType;
   onPress: () => void;
   badge?: string;
 };
 
-export function FeaturedCard({ title, description, emoji, onPress, badge = 'DESTACADO' }: FeaturedCardProps) {
+export function FeaturedCard({ title, description, image, onPress, badge = 'DESTACADO' }: FeaturedCardProps) {
   return (
     <TouchableOpacity onPress={onPress}>
       <View style={styles.card}>
         <View style={styles.badgeContainer}>
           <Text style={styles.badgeText}>{badge}</Text>
         </View>
-        
-        <Text style={styles.emoji}>{emoji}</Text>
+        {image ? <Image source={image} style={styles.media} resizeMode="cover" /> : <View style={styles.mediaPlaceholder} />}
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.description}>{description}</Text>
         
@@ -34,7 +33,7 @@ export function FeaturedCard({ title, description, emoji, onPress, badge = 'DEST
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: '#BFDBFE', // Azul pastel claro
+    backgroundColor: '#EDF2FF', // Azul muy claro agradable
     borderRadius: 16,
     padding: 24,
     width: '100%',
@@ -46,7 +45,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   badgeContainer: {
-    backgroundColor: '#93C5FD', // Azul pastel más oscuro
+    backgroundColor: '#BFDBFE', // Azul pastel medio
     paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 8,
@@ -54,7 +53,7 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   badgeText: {
-    color: '#1E40AF', // Azul oscuro para contraste
+    color: '#0F172A', // Texto más oscuro para buen contraste
     fontWeight: 'bold',
     fontSize: 14,
   },
@@ -62,6 +61,19 @@ const styles = StyleSheet.create({
     fontSize: 48,
     marginBottom: 16,
     textAlign: 'center',
+  },
+  media: {
+    width: '100%',
+    height: 160,
+    borderRadius: 12,
+    marginBottom: 16,
+  },
+  mediaPlaceholder: {
+    width: '100%',
+    height: 160,
+    borderRadius: 12,
+    marginBottom: 16,
+    backgroundColor: '#FEF3C7',
   },
   title: {
     fontSize: 22,
@@ -78,7 +90,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   button: {
-    backgroundColor: '#60A5FA', // Azul pastel medio
+    backgroundColor: '#60A5FA', // Conservamos un azul agradable
     padding: 14,
     borderRadius: 10,
     alignItems: 'center',

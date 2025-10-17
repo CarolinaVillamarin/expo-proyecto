@@ -45,13 +45,13 @@ const styles = StyleSheet.create<Styles>({
   },
   headerTitle: {
     fontSize: 28,
-    fontWeight: 'bold',
-    color: '#1E3A8A',
+    fontWeight: '700',
+    color: '#0F172A',
     marginBottom: 4,
   },
   headerSubtitle: {
     fontSize: 16,
-    color: '#6B7280',
+    color: '#475569',
   },
   sectionContainer: {
     alignItems: 'center',
@@ -61,8 +61,8 @@ const styles = StyleSheet.create<Styles>({
   },
   sectionTitle: {
     fontSize: 24,
-    fontWeight: 'bold',
-    color: '#1E3A8A',
+    fontWeight: '700',
+    color: '#0F172A',
     marginBottom: 16,
   },
   cardsContainer: {
@@ -92,16 +92,16 @@ export default function CardsScreen() {
           <Text style={styles.sectionTitle}>Default Cards</Text>
           <View style={styles.cardsContainer}>
             <DefaultCard
-              title="React Native"
-              description="Framework para crear aplicaciones móviles multiplataforma"
-              emoji="📱"
-              onPress={() => handlePress('React Native')}
+            title="React Native"
+            description="Framework para crear aplicaciones móviles multiplataforma"
+                image={{ uri: 'https://picsum.photos/seed/reactnative/800/400' }}
+                onPress={() => handlePress('React Native')}
             />
             <DefaultCard
-              title="Desarrollo Web"
-              description="Aprende las tecnologías más demandadas en desarrollo web"
-              emoji="💻"
-              onPress={() => handlePress('Desarrollo Web')}
+            title="Desarrollo Web"
+            description="Aprende las tecnologías más demandadas en desarrollo web"
+                image={{ uri: 'https://picsum.photos/seed/webdev/800/400' }}
+                onPress={() => handlePress('Desarrollo Web')}
             />
           </View>
         </View>
@@ -112,8 +112,8 @@ export default function CardsScreen() {
           <View style={styles.cardsContainer}>
             <FeaturedCard
               title="Curso Full Stack"
-              description="¡Conviértete en desarrollador full stack! Aprende frontend, backend y bases de datos"
-              emoji="🚀"
+                description="¡Conviértete en desarrollador full stack! Aprende frontend, backend y bases de datos"
+                image={{ uri: 'https://picsum.photos/seed/fullstack/800/400' }}
               badge="DESTACADO"
               onPress={() => handlePress('Curso Full Stack')}
             />
@@ -125,27 +125,27 @@ export default function CardsScreen() {
           <Text style={styles.sectionTitle}>Compact Cards</Text>
           <View style={styles.cardsContainer}>
             <CompactCard
-              title="HTML & CSS"
-              description="Fundamentos del desarrollo web"
-              emoji="🎨"
-              onPress={() => handlePress('HTML & CSS')}
+            title="HTML & CSS"
+            description="Fundamentos del desarrollo web"
+                image={{ uri: 'https://picsum.photos/seed/htmlcss/200/200' }}
+            onPress={() => handlePress('HTML & CSS')}
             />
             <CompactCard
-              title="JavaScript"
-              description="El lenguaje de la web"
-              emoji="⚡"
-              onPress={() => handlePress('JavaScript')}
+            title="JavaScript"
+            description="El lenguaje de la web"
+                image={{ uri: 'https://picsum.photos/seed/javascript/200/200' }}
+            onPress={() => handlePress('JavaScript')}
             />
             <CompactCard
-              title="Git & GitHub"
-              description="Control de versiones y colaboración"
-              emoji="🔄"
-              onPress={() => handlePress('Git & GitHub')}
+            title="Git & GitHub"
+            description="Control de versiones y colaboración"
+                image={{ uri: 'https://picsum.photos/seed/git/200/200' }}
+            onPress={() => handlePress('Git & GitHub')}
             />
             <CompactCard
               title="Base de Datos"
               description="SQL y NoSQL"
-              emoji="💾"
+              image={{ uri: 'https://picsum.photos/seed/database/200/200' }}
               onPress={() => handlePress('Base de Datos')}
             />
           </View>

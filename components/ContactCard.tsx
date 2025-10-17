@@ -81,7 +81,7 @@ export function ContactCard({ contact, onPress }: ContactCardProps) {
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: 'white',
+    backgroundColor: '#F8FAFC',
     borderRadius: 12,
     padding: 16,
     marginHorizontal: 16,
@@ -155,7 +155,7 @@ const styles = StyleSheet.create({
 
   company: {
     fontSize: 12,
-    color: '#3b82f6',
+    color: '#2563EB',
     fontWeight: '500',
   } as TextStyle,
 

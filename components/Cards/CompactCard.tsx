@@ -1,18 +1,18 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, Image, ImageSourcePropType } from 'react-native';
 
 type CompactCardProps = {
   title: string;
   description: string;
-  emoji: string;
+  image?: ImageSourcePropType;
   onPress: () => void;
 };
 
-export function CompactCard({ title, description, emoji, onPress }: CompactCardProps) {
+export function CompactCard({ title, description, image, onPress }: CompactCardProps) {
   return (
     <TouchableOpacity onPress={onPress}>
       <View style={styles.card}>
-        <Text style={styles.emoji}>{emoji}</Text>
+        {image ? <Image source={image} style={styles.emojiImage} /> : <View style={styles.emoji} />}
         <View style={styles.content}>
           <Text style={styles.title}>{title}</Text>
           <Text style={styles.description} numberOfLines={1}>{description}</Text>
@@ -25,7 +25,7 @@ export function CompactCard({ title, description, emoji, onPress }: CompactCardP
 
 const styles = StyleSheet.create({
   card: {
-    backgroundColor: 'white',
+    backgroundColor: '#F7FAFC',
     borderRadius: 12,
     padding: 16,
     width: '100%',
@@ -41,9 +41,15 @@ const styles = StyleSheet.create({
   emoji: {
     fontSize: 24,
     marginRight: 16,
-    backgroundColor: '#EFF6FF', // Azul pastel muy claro
+    backgroundColor: '#EEF2FF', // Lavanda claro
     padding: 8,
     borderRadius: 10,
+  },
+  emojiImage: {
+    width: 48,
+    height: 48,
+    borderRadius: 8,
+    marginRight: 12,
   },
   content: {
     flex: 1,
@@ -56,12 +62,12 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   description: {
-    color: '#3B82F6', // Azul medio
+    color: '#2563EB', // Azul vivo
     fontSize: 14,
   },
   arrow: {
     fontSize: 20,
-    color: '#60A5FA', // Azul pastel
+    color: '#0EA5E9', // Azul claro
     fontWeight: 'bold',
   },
 });
